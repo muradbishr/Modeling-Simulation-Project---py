@@ -1,0 +1,167 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Medical App Model" id="gFlow">
+    <mxGraphModel dx="284" dy="2984" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" background="#FFFFFF" math="0" shadow="1" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="2" target="kA8ghQgrjgK4C546Rrwj-42" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="2" target="kA8ghQgrjgK4C546Rrwj-44" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2" value="Patient Visit Starts" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1570" y="-2053" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-39" target="2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-39" value="Start" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1590" y="-2173" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-42" target="kA8ghQgrjgK4C546Rrwj-46" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-42" value="Uess the App" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="-1943" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-44" target="kA8ghQgrjgK4C546Rrwj-56" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-44" value="Does not Use the App" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1872" y="-1943" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-46" value="Is this an emergency?" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1271" y="-1820" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-47" value="Show Emergency Info Instantly" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="-1610" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-49" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-46" target="kA8ghQgrjgK4C546Rrwj-47" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-50" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-46" target="kA8ghQgrjgK4C546Rrwj-62" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1501" y="-1610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-56" value="Is this an emergency?" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1863" y="-1810" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-57" value="Ask Patient for Allergies/meds" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1752" y="-1600" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-71" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-58" target="kA8ghQgrjgK4C546Rrwj-70" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-58" value="Ask Patient for Previous Docments" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-1600" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-59" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-56" target="kA8ghQgrjgK4C546Rrwj-57" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-60" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-56" target="kA8ghQgrjgK4C546Rrwj-58" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-62" value="Upload Docment?" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="-1610" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-83" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-63" target="kA8ghQgrjgK4C546Rrwj-82" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-63" value="&lt;div&gt;&amp;nbsp;Detect doc type&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(handwritten, etc.)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-1400" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-64" value="Skip Update, Show Old Record" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1570" y="-1400" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-65" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-62" target="kA8ghQgrjgK4C546Rrwj-63" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-66" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-62" target="kA8ghQgrjgK4C546Rrwj-64" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-73" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-70" target="kA8ghQgrjgK4C546Rrwj-72" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-70" value="Patient Brings Paper&amp;nbsp;&lt;div&gt;or Tries to Recall&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-1460" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-75" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-72" target="kA8ghQgrjgK4C546Rrwj-74" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-72" value="&lt;div&gt;Doctor manually reads&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;or asks follow-up questions&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-1320" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-77" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-74" target="kA8ghQgrjgK4C546Rrwj-76" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-74" value="&lt;div&gt;Info may be incomplete or&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;miscommunicated&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-1180" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-76" target="kA8ghQgrjgK4C546Rrwj-78" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-76" value="Doctor Notes Uncertain Info" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-1040" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-78" target="kA8ghQgrjgK4C546Rrwj-80" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-78" value="&lt;div&gt;&amp;nbsp;Doctor makes cautious or&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;assumption-based decision&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-900" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.531;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-80" target="kA8ghQgrjgK4C546Rrwj-92" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2080" y="-620" />
+              <mxPoint x="1811" y="-620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-80" value="&lt;div&gt;Visit takes ~15 mins&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="-760" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-85" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-82" target="kA8ghQgrjgK4C546Rrwj-84" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-82" value="&lt;div&gt;Use AI to extract info&amp;nbsp; &amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;(confidence: low/med/high)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-1260" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-87" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-84" target="kA8ghQgrjgK4C546Rrwj-86" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-84" value="&lt;div&gt;User reviews/corrects fields &lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(if needed)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-1120" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-89" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-86" target="kA8ghQgrjgK4C546Rrwj-88" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-86" value="&lt;div&gt;Save tio Patient History&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-980" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-91" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-88" target="kA8ghQgrjgK4C546Rrwj-90" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-88" value="&lt;div&gt;Doctor Uses Full Context for Accurate Decision&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-840" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-90" target="kA8ghQgrjgK4C546Rrwj-92" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-90" value="&lt;div&gt;Visit Takes ~7 mins&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1337" y="-700" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="kA8ghQgrjgK4C546Rrwj-92" target="kA8ghQgrjgK4C546Rrwj-95" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-92" value="&lt;div&gt;End Visit – Doctor updates or prints record&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1681" y="-600" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kA8ghQgrjgK4C546Rrwj-95" value="End" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1751" y="-492" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
